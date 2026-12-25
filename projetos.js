@@ -40,7 +40,7 @@ const PROJETOS = [
     recomendacao: 'Bloquear pagamento sem conferência, começando pelo DF, e somar os aditivos anteriores antes de aprovar um novo.',
     imagem: 'imagens/4-contratos.png', alt: 'Contratos ativos por pendência: 17 com certidão vencida ou ausente, 13 com prazo vencido, 11 com aditivos acima de 25% e 7 com cadastro irregular.',
     ferramentas: 'SQL, Python, Excel, Power BI', estado: 'andamento',
-    links: { 'Repositório': 'https://github.com/VitorArgolo-BI/conformidade-fornecedores-contratos', 'Painel': '' } },
+    links: { 'Repositório': 'https://github.com/VitorArgolo-BI/horizonte-contratos', 'Painel': '' } },
   { titulo: 'Inadimplência e fluxo de caixa', setor: 'Financeiro', empresa: 'Distribuidora Araguaia Alimentos',
     problema: 'A empresa vende bem, mas falta caixa. Para onde foi o dinheiro?',
     abordagem: 'Montei a ponte entre resultado e caixa, calculei os prazos médios e previ os recebimentos pelo histórico de cada grupo de clientes.',
@@ -48,7 +48,7 @@ const PROJETOS = [
     recomendacao: 'Cobrar os cinco maiores devedores, renegociar prazos e bloquear venda a prazo para quem deve há mais de 30 dias.',
     imagem: 'imagens/5-financeiro.png', alt: 'Do caixa de 2024 ao de 2025, em R$ mil: 1.143, mais 861 de resultado, menos 1.718 retidos com clientes, menos 271 pagos antes a fornecedores, igual a 14.',
     ferramentas: 'SQL, Python, Power BI (DAX)', estado: 'andamento',
-    links: { 'Repositório': 'https://github.com/VitorArgolo-BI/inadimplencia-fluxo-de-caixa', 'Painel': '' } },
+    links: { 'Repositório': 'https://github.com/VitorArgolo-BI/araguaia-caixa', 'Painel': '' } },
   { titulo: 'SLA, atrasos e custo de frete', setor: 'Logística do agro', empresa: 'AgroRota Transportes',
     problema: 'Atrasos na safra custam caro. Quais rotas e períodos estouram o prazo e o custo?',
     abordagem: 'Separei o tempo de carga, estrada e descarga e usei regressão para comparar motoristas em condições parecidas.',
@@ -56,7 +56,7 @@ const PROJETOS = [
     recomendacao: 'Negociar janelas de descarga nos portos antes da safra e carregar pela manhã as rotas de até 250 km.',
     imagem: 'imagens/6-logistica.png', alt: 'Entregas no prazo por mês em 2025: na safra, os portos caem para perto de 50%, e os demais destinos ficam acima de 70%.',
     ferramentas: 'SQL, Python (regressão), Power BI', estado: 'andamento',
-    links: { 'Repositório': 'https://github.com/VitorArgolo-BI/sla-custo-frete-agro', 'Painel': '' } }
+    links: { 'Repositório': 'https://github.com/VitorArgolo-BI/agrorota-fretes', 'Painel': '' } }
 ];
 
 // Casa Cerrado, jan/2024 a dez/2025: [receita líquida em R$, margem bruta em %]
