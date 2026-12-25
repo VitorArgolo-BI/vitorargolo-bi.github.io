@@ -54,7 +54,7 @@ const PROJETOS = [
     abordagem: 'Separei o tempo de carga, estrada e descarga e usei regressão para comparar motoristas em condições parecidas.',
     achado: 'Os atrasos custaram R$ 868 mil em 2025. Três rotas de porto fazem 19% das viagens e 59% desse custo, e o tempo se perde na fila de descarga, não na estrada.',
     recomendacao: 'Negociar janelas de descarga nos portos antes da safra e carregar pela manhã as rotas de até 250 km.',
-    imagem: 'imagens/6-logistica.png', alt: 'Entregas no prazo por mês em 2025: na safra, os portos caem para perto de 50%, e os demais destinos ficam acima de 70%.',
+    imagem: 'imagens/6-logistica-painel.png', alt: 'Prévia do painel de fretes de 2025: os atrasos custaram R$ 868 mil, alta de 35,3%, e 80,5% das entregas chegaram no prazo. Nos portos, na safra, foram 52,2%.',
     ferramentas: 'SQL, Python (regressão), Power BI', estado: 'andamento',
     links: { 'Repositório': 'https://github.com/VitorArgolo-BI/agrorota-fretes', 'Painel': '' } }
 ];
