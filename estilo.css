@@ -37,10 +37,10 @@ h1{font-size:clamp(42px,6.4vw,68px);font-weight:500;line-height:1.05;letter-spac
 .bio{margin-top:14px;color:#c4cfe0;max-width:58ch}
 .botoes,.redes{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
 .botao{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:23px;background:var(--claro);color:#10213f;font-weight:600;text-decoration:none}
-.botao{transition:background-color .2s,filter .2s}
+.botao{transition:background-color .2s}
 .botao.claro{background:#fff}
 .botao.claro:hover,.botao.claro:focus-visible{background:var(--claro)}
-.botao:not(.claro):hover{filter:brightness(1.08)}
+.botao:not(.claro):hover,.botao:not(.claro):focus-visible{background:#fff}
 .redes{margin-top:22px}
 .redes a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#ffffff1f}
 .redes a:hover{background:#ffffff40}
