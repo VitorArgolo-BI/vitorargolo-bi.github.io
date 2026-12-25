@@ -22,7 +22,7 @@ const PROJETOS = [
     abordagem: 'Calculei o turnover esperado para os cargos de cada gestor, para separar o efeito do cargo do efeito da equipe.',
     achado: 'O turnover subiu de 39,9% para 44,6% por causa dos contratos novos. Cinco dos 24 postos concentram 57% das saídas, e uma única equipe teve 77 desligamentos, quando o esperado para os cargos dela era 45.',
     recomendacao: 'Ouvir a equipe que ficou 69% acima do esperado e acompanhar os primeiros 90 dias dos contratados.',
-    imagem: 'imagens/2-rh.png', alt: 'Desligamentos por posto em 2025: cinco postos somam 57% das saídas, com 25% do efetivo.',
+    imagem: 'imagens/2-rh-painel.png', alt: 'Prévia do painel de RH de 2025: turnover de 44,6%, 211 desligamentos e R$ 535 mil em reposição. Os contratos novos rodaram a 86,4%.',
     ferramentas: 'Python (Pandas), SQL, Power BI', estado: 'andamento',
     links: { 'Repositório': 'https://github.com/VitorArgolo-BI/rotatividade-rh', 'Painel': '' } },
   { titulo: 'Notas fiscais retidas e tempo de liberação', setor: 'Gestão hospitalar', empresa: 'Hospital Santa Aurora',
