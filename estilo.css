@@ -15,7 +15,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,p
 .pular:focus{left:8px;top:8px}
 /* topo */
 .topo{position:sticky;top:0;z-index:2;background:var(--noite);color:#fff;border-bottom:1px solid #ffffff24}
-.topo .dentro{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:64px}
+.topo .dentro{width:calc(100% - clamp(32px,4vw,64px));display:flex;align-items:center;gap:12px;min-height:64px}
 .avatar img{display:block;width:44px;height:44px;border-radius:50%;border:2px solid var(--claro);object-fit:cover}
 nav{display:flex;gap:clamp(10px,1.6vw,20px)}
 nav a{display:inline-flex;align-items:center;gap:5px;min-height:44px;font-size:14px;text-decoration:none;color:#dbe4f2;white-space:nowrap}
@@ -23,6 +23,7 @@ nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:6px}
 nav span{color:var(--claro)}
 #abrir,#tema{display:grid;flex:none;width:44px;height:44px;padding:0;border:1px solid #ffffff40;border-radius:10px;background:none;color:#fff;place-items:center;cursor:pointer}
 #abrir{display:none}
+#tema{border-radius:50%}
 #tema:hover,#abrir:hover{background:#ffffff1f}
 .topo nav{margin-left:auto}
 /* abertura */
@@ -140,7 +141,7 @@ th:first-child,td:first-child{text-align:left}
 pre{margin:12px 0 0;padding:18px;overflow-x:auto;border-radius:12px;background:var(--noite);color:#eaf1fb;font:14px/1.6 ui-monospace,Consolas,monospace}
 @media(max-width:1080px){
 #abrir{display:grid}
-#tema{margin-left:auto}
+#abrir{margin-left:auto}
 #menu{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;gap:0;padding:8px 16px 16px;background:var(--noite);border-bottom:1px solid #ffffff24}
 #menu.aberto{display:flex}
 #menu a{font-size:16px}
