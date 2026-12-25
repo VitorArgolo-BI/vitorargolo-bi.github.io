@@ -47,9 +47,13 @@
 
   if ($('lista')) {
     const celula = (titulo, texto) => `<div><h4>${titulo}</h4><p>${texto}</p></div>`;
-    $('lista').innerHTML = PROJETOS.map((p, i) => `<article class="projeto">
-      <p class="selo">${ESTADOS[p.estado]}</p>
-      <h3>${i + 1}. ${p.titulo}</h3><small>${p.setor}, ${p.empresa}</small>
+    const identidade = c => c ? ` style="--escura:${c.escura};--principal:${c.principal};--claro-marca:${c.fundo};--filete:${c.filete}"` : '';
+    $('lista').innerHTML = PROJETOS.map((p, i) => `<article class="projeto${p.cores ? ' marca' : ''}"${identidade(p.cores)}>
+      <header>
+        <div class="empresa">${p.marca ? `<img src="${p.marca}" alt="" width="48" height="36">` : ''}<p>${p.empresa}<small>${p.setor}</small></p></div>
+        <p class="selo">${ESTADOS[p.estado]}</p>
+        <h3>${i + 1}. ${p.titulo}</h3>
+      </header>
       <div class="celulas">${celula('Problema', p.problema)}${celula('Abordagem', p.abordagem)}${celula('Resultado', p.achado)}${celula('Recomendação', p.recomendacao)}</div>
       <img src="${p.imagem}" alt="${p.alt}" loading="lazy">
       <ul class="chips">${p.ferramentas.split(', ').map(f => `<li>${icone(ICONES[f] || 'graficos')}${f}</li>`).join('')}</ul>

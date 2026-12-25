@@ -108,6 +108,24 @@ section:not(.abertura){padding:clamp(52px,7vw,84px) 0}
 .paineis{margin:48px 0}
 .paineis img{display:block;width:100%;height:auto;margin:16px 0;border:1px solid var(--linha);border-radius:10px}
 .projeto>img{display:block;width:100%;height:auto;max-width:780px;margin:20px auto 0;padding:12px;border:1px solid var(--linha);border-radius:10px;background:#fff}
+.projeto header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px}
+.projeto header h3{flex-basis:100%;margin-top:4px}
+.empresa{display:flex;align-items:center;gap:14px}
+.empresa img{flex:none}
+.empresa p{font-weight:600;line-height:1.35}
+/* identidade de cada empresa: as cores vêm de projetos.js */
+.marca{--tom:var(--principal);--borda:color-mix(in srgb,var(--principal) 24%,#fff);padding-top:0;overflow:hidden;border-color:var(--borda);background:var(--claro-marca)}
+.marca header{position:relative;margin:0 calc(-1*clamp(18px,3vw,30px));padding:22px clamp(18px,3vw,30px) 26px;background:var(--escura);color:#fff}
+.marca header::after{content:"";position:absolute;inset:auto 0 0;height:4px;background:var(--filete)}
+.marca header small{color:#ffffffc4}
+.marca .selo{background:#ffffff24;color:#fff}
+.marca .celulas div,.marca .chips li{background:var(--cartao);border-color:var(--borda)}
+.marca .celulas h4,.marca .chips .ic{color:var(--tom)}
+.marca>img{padding:0;border-color:var(--borda)}
+.marca .links a{border-color:var(--tom);color:var(--tom)}
+.marca .links a:hover{background:var(--principal);border-color:var(--principal);color:#fff}
+:root[data-tema=escuro] .marca{--tom:color-mix(in srgb,var(--principal) 42%,#fff);--borda:color-mix(in srgb,var(--principal) 50%,#1a2438);background:color-mix(in srgb,var(--escura) 60%,#0c1424)}
+:root[data-tema=escuro] .marca .celulas div,:root[data-tema=escuro] .marca .chips li{background:color-mix(in srgb,var(--principal) 14%,#111a2b)}
 .celulas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
 .celulas div{padding:16px 18px;border:1px solid var(--linha);border-radius:10px;background:var(--folha)}
 .celulas h4{font-size:15px;color:var(--titulo)}
@@ -161,5 +179,5 @@ pre{margin:12px 0 0;padding:18px;overflow-x:auto;border-radius:12px;background:v
 .abertura .dentro,.numeros,.tres,.duas,.quatro,.cinco,.celulas,.achados{grid-template-columns:minmax(0,1fr)}
 .cinco>*,.cinco>:nth-child(-n+2){grid-column:auto}
 .moldura{max-width:320px;justify-self:center}
-.projeto>img{padding:4px}}
+.projeto:not(.marca)>img{padding:4px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.explorar rect{animation:none}.cubo,.cubo .ic{transition:none}.ferr li:hover .cubo,.ferr li:hover .ic{transform:none}}

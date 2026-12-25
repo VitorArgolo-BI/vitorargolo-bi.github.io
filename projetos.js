@@ -1,5 +1,6 @@
 // Edite só este arquivo para atualizar o site.
 // estado: 'pronto' (painel conferido e repositório no ar) ou 'andamento' (painel em revisão).
+// cores: identidade da empresa no cartão do projeto; para voltar ao visual neutro, apague marca e cores.
 // links: preencha o endereço quando existir; os vazios não aparecem no site.
 
 const CONTATO = {
@@ -10,6 +11,7 @@ const CONTATO = {
 
 const PROJETOS = [
   { titulo: 'Curva ABC e desempenho de vendas', setor: 'Varejo', empresa: 'Casa Cerrado',
+    marca: 'imagens/marcas/1-casa-cerrado.svg', cores: { escura: '#0f2e28', principal: '#007a5e', fundo: '#e9eeeb', filete: '#e5a823' },
     problema: 'O faturamento cresce, mas o lucro não. Quais produtos, lojas e descontos explicam isso?',
     abordagem: 'Limpei as vendas, montei a curva ABC no Excel e comparei preço, custo e desconto por produto, loja e vendedor em SQL.',
     achado: 'A receita subiu 7,2% e o lucro bruto caiu 9,4%. A perda está nos materiais básicos, onde o custo subiu mais que o preço e a campanha de desconto não se pagou.',
@@ -18,6 +20,7 @@ const PROJETOS = [
     ferramentas: 'Power Query, SQL, Excel, Power BI', estado: 'andamento',
     links: { 'Ver análise completa': 'caso.html', 'Repositório': 'https://github.com/VitorArgolo-BI/casa-cerrado-vendas', 'Painel': '' } },
   { titulo: 'Turnover e absenteísmo', setor: 'Recursos humanos', empresa: 'Meia Ponte Serviços Terceirizados',
+    marca: 'imagens/marcas/2-meia-ponte.svg', cores: { escura: '#3b1538', principal: '#7b3a78', fundo: '#f3eff4', filete: '#e2553d' },
     problema: 'A rotatividade alta encarece os contratos. Em quais postos, cargos e gestores ela se concentra?',
     abordagem: 'Calculei o turnover esperado para os cargos de cada gestor, para separar o efeito do cargo do efeito da equipe.',
     achado: 'O turnover subiu de 39,9% para 44,6% por causa dos contratos novos. Cinco dos 24 postos concentram 57% das saídas, e uma única equipe teve 77 desligamentos, quando o esperado para os cargos dela era 45.',
@@ -26,6 +29,7 @@ const PROJETOS = [
     ferramentas: 'Python (Pandas), SQL, Power BI', estado: 'andamento',
     links: { 'Repositório': 'https://github.com/VitorArgolo-BI/rotatividade-rh', 'Painel': '' } },
   { titulo: 'Notas fiscais retidas e tempo de liberação', setor: 'Gestão hospitalar', empresa: 'Hospital Santa Aurora',
+    marca: 'imagens/marcas/3-santa-aurora.svg', cores: { escura: '#0a3442', principal: '#00668c', fundo: '#edf3f5', filete: 'linear-gradient(90deg, #2f8fa3, #e8638a, #f3b48c)' },
     problema: 'Notas paradas atrasam pagamentos e geram multas. Em que etapa o fluxo trava?',
     abordagem: 'Medi o tempo de cada nota nas cinco etapas do fluxo e simulei em SQL e Excel um limite de dias para o ateste.',
     achado: 'A trava é o ateste, com quase metade do tempo de liberação. O Financeiro fica com menos de 10%. Limitar o ateste a 7 dias reduziria os pagamentos em atraso de 730 para 411 notas, segundo a simulação.',
@@ -34,6 +38,7 @@ const PROJETOS = [
     ferramentas: 'SQL, Power Query, Excel, Power BI', estado: 'andamento',
     links: { 'Repositório': 'https://github.com/VitorArgolo-BI/santa-aurora-notas', 'Painel': '' } },
   { titulo: 'Conformidade de fornecedores e contratos', setor: 'Suprimentos', empresa: 'Construtora Horizonte Planalto',
+    marca: 'imagens/marcas/4-horizonte-planalto.svg', cores: { escura: '#24292e', principal: '#a04f22', fundo: '#eeeff0', filete: '#b5602f' },
     problema: 'Há certidões vencidas e aditivos sem controle. Quais contratos trazem mais risco?',
     abordagem: 'Reconstruí a situação de cada fornecedor no dia de cada pagamento, com SQL e Python.',
     achado: 'Dos 135 contratos ativos, 43 têm alguma pendência. Nas obras do DF, desde abril de 2026, 19,8% dos pagamentos sem conferência foram para fornecedor irregular, contra 1,2% dos conferidos.',
@@ -42,6 +47,7 @@ const PROJETOS = [
     ferramentas: 'SQL, Python, Excel, Power BI', estado: 'andamento',
     links: { 'Repositório': 'https://github.com/VitorArgolo-BI/horizonte-contratos', 'Painel': '' } },
   { titulo: 'Inadimplência e fluxo de caixa', setor: 'Financeiro', empresa: 'Distribuidora Araguaia Alimentos',
+    marca: 'imagens/marcas/5-araguaia.svg', cores: { escura: '#10213f', principal: '#2a66ae', fundo: '#edf1f7', filete: '#d8a73c' },
     problema: 'A empresa vende bem, mas falta caixa. Para onde foi o dinheiro?',
     abordagem: 'Montei a ponte entre resultado e caixa, calculei os prazos médios e previ os recebimentos pelo histórico de cada grupo de clientes.',
     achado: 'As vendas cresceram 14,3%, e o caixa caiu de R$ 1,14 milhão para R$ 14 mil. O dinheiro ficou com os clientes: o prazo médio de recebimento passou de 27,6 para 44,5 dias.',
@@ -50,6 +56,7 @@ const PROJETOS = [
     ferramentas: 'SQL, Python, Power BI (DAX)', estado: 'andamento',
     links: { 'Repositório': 'https://github.com/VitorArgolo-BI/araguaia-caixa', 'Painel': '' } },
   { titulo: 'SLA, atrasos e custo de frete', setor: 'Logística do agro', empresa: 'AgroRota Transportes',
+    marca: 'imagens/marcas/6-agrorota.svg', cores: { escura: '#2c1a13', principal: '#8a4724', fundo: '#f3eeea', filete: 'repeating-linear-gradient(90deg, #f0c08a 0 22px, #2c1a13 22px 40px)' },
     problema: 'Atrasos na safra custam caro. Quais rotas e períodos estouram o prazo e o custo?',
     abordagem: 'Separei o tempo de carga, estrada e descarga e usei regressão para comparar motoristas em condições parecidas.',
     achado: 'Os atrasos custaram R$ 868 mil em 2025. Três rotas de porto fazem 19% das viagens e 59% desse custo, e o tempo se perde na fila de descarga, não na estrada.',
