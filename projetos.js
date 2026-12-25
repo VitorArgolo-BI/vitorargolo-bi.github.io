@@ -38,7 +38,7 @@ const PROJETOS = [
     abordagem: 'Reconstruí a situação de cada fornecedor no dia de cada pagamento, com SQL e Python.',
     achado: 'Dos 135 contratos ativos, 43 têm alguma pendência. Nas obras do DF, desde abril de 2026, 19,8% dos pagamentos sem conferência foram para fornecedor irregular, contra 1,2% dos conferidos.',
     recomendacao: 'Bloquear pagamento sem conferência, começando pelo DF, e somar os aditivos anteriores antes de aprovar um novo.',
-    imagem: 'imagens/4-contratos.png', alt: 'Contratos ativos por pendência: 17 com certidão vencida ou ausente, 13 com prazo vencido, 11 com aditivos acima de 25% e 7 com cadastro irregular.',
+    imagem: 'imagens/4-contratos-painel.png', alt: 'Prévia do painel de contratos: 43 dos 135 contratos ativos têm pendência, somando R$ 26,6 milhões. Cada obra aparece como um prédio em que cada janela é um contrato.',
     ferramentas: 'SQL, Python, Excel, Power BI', estado: 'andamento',
     links: { 'Repositório': 'https://github.com/VitorArgolo-BI/horizonte-contratos', 'Painel': '' } },
   { titulo: 'Inadimplência e fluxo de caixa', setor: 'Financeiro', empresa: 'Distribuidora Araguaia Alimentos',
