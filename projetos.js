@@ -30,7 +30,7 @@ const PROJETOS = [
     abordagem: 'Medi o tempo de cada nota nas cinco etapas do fluxo e simulei em SQL e Excel um limite de dias para o ateste.',
     achado: 'A trava é o ateste, com quase metade do tempo de liberação. O Financeiro fica com menos de 10%. Limitar o ateste a 7 dias reduziria os pagamentos em atraso de 730 para 411 notas, segundo a simulação.',
     recomendacao: 'Limitar o ateste a 7 dias corridos, com substituto definido, e exigir pedido de compra antes da entrega.',
-    imagem: 'imagens/3-hospital.png', alt: 'Parte do tempo de liberação por etapa: ateste 46,5%, conferência 24,4%, fiscal 14,6%, financeiro 9,5% e recebimento 5,0%.',
+    imagem: 'imagens/3-hospital-painel.png', alt: 'Prévia do painel de notas de 2025: 30,9% das notas retidas e R$ 130.929 em multa e juros. O ateste leva 6,5 dias em média, 46,5% do tempo de liberação.',
     ferramentas: 'SQL, Power Query, Excel, Power BI', estado: 'andamento',
     links: { 'Repositório': 'https://github.com/VitorArgolo-BI/santa-aurora-notas', 'Painel': '' } },
   { titulo: 'Conformidade de fornecedores e contratos', setor: 'Suprimentos', empresa: 'Construtora Horizonte Planalto',
