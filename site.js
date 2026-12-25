@@ -27,6 +27,24 @@
     $('menu').addEventListener('click', e => e.target.closest('a') && alternar(false));
   }
 
+  // Botão Explorar: 40 s por volta em repouso e 8 s com o mouse em cima, sem salto na troca.
+  const explorar = document.querySelector('.explorar');
+  const giro = explorar?.querySelector('rect').getAnimations?.()[0];
+  if (giro) {
+    let quadro;
+    const acelerar = alvo => {
+      cancelAnimationFrame(quadro);
+      const passo = () => {
+        const falta = alvo - giro.playbackRate;
+        giro.playbackRate = Math.abs(falta) < .02 ? alvo : giro.playbackRate + falta * .08;
+        if (giro.playbackRate !== alvo) quadro = requestAnimationFrame(passo);
+      };
+      passo();
+    };
+    for (const e of ['mouseenter', 'focus']) explorar.addEventListener(e, () => acelerar(5));
+    for (const e of ['mouseleave', 'blur']) explorar.addEventListener(e, () => acelerar(1));
+  }
+
   if ($('lista')) {
     const celula = (titulo, texto) => `<div><h4>${titulo}</h4><p>${texto}</p></div>`;
     $('lista').innerHTML = PROJETOS.map((p, i) => `<article class="projeto">
