@@ -2,112 +2,128 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>Vitor Argôlo, dados e BI</title>
+<title>Vitor Argôlo | Análise de Dados e BI</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Portfólio de análise de dados e BI de Vitor Argôlo, de Goiânia: projetos com SQL, Power BI, Excel e Python sobre problemas de negócio.">
-<meta property="og:title" content="Vitor Argôlo, análise de dados e BI">
-<meta property="og:description" content="Projetos com SQL, Power BI, Excel e Python sobre problemas de negócio.">
+<meta name="description" content="Portfólio de análise de dados e BI de Vitor Argôlo, de Goiânia: seis projetos com SQL, Power BI, Excel e Python.">
+<meta name="theme-color" content="#10213f">
+<meta property="og:title" content="Vitor Argôlo | Análise de Dados e BI">
+<meta property="og:description" content="Portfólio de análise de dados e BI de Vitor Argôlo, de Goiânia: seis projetos com SQL, Power BI, Excel e Python.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M1 9h4v6H1zM6 5h4v10H6z' fill='%23777'/><path d='M11 1h4v14h-4z' fill='%23e4002b'/></svg>">
+<meta property="og:image" content="https://vitorargolo-bi.github.io/imagens/vitor.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='4' fill='%2310213f'/><path d='M3 8h2v5H3zM7 5h2v8H7zM11 3h2v10h-2z' fill='%239cc9ff'/></svg>">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<header class="band topo">
-  <a class="nome" href="#inicio">Vitor Argôlo</a>
-  <nav aria-label="Seções">
-    <a href="#caso">Caso</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
-  </nav>
-</header>
-
-<main id="inicio">
-<section class="band abertura">
-  <div class="intro">
-    <h1>Análise de dados e BI para quem precisa decidir</h1>
-    <div>
-      <p>Sou de Goiânia e trabalho com contratos e suprimentos. Estou levando essa vivência para a área de dados, com SQL, Power BI, Excel e Python.</p>
-      <p>Disponível para vagas de analista júnior e projetos freelancer ou PJ.</p>
-    </div>
+<a class="pular" href="#sobre">Ir para o conteúdo</a>
+<header class="topo"><div class="dentro">
+  <a class="avatar" href="#inicio" aria-label="Início"><img src="imagens/vitor.jpg" alt=""></a>
+  <button id="abrir" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i class="ic" style="--i:url(imagens/icones/menu.svg)"></i></button>
+  <nav id="menu" aria-label="Seções"><a href="#inicio"><span>01.</span> Início</a><a href="#sobre"><span>02.</span> Sobre</a><a href="#atuacao"><span>03.</span> Atuação</a><a href="#ferramentas"><span>04.</span> Ferramentas</a><a href="#formacao"><span>05.</span> Formação</a><a href="#experiencia"><span>06.</span> Experiência</a><a href="#projetos"><span>07.</span> Projetos</a><a href="#proximos"><span>08.</span> Próximos passos</a><a href="#contato"><span>09.</span> Contato</a></nav>
+</div></header>
+<main>
+<section id="inicio" class="abertura"><div class="dentro">
+  <div>
+    <p class="ola">Olá, eu sou</p>
+    <h1>Vitor Argôlo.</h1>
+    <p class="papel">Análise de Dados e Business Intelligence</p>
+    <p class="cargo">Em transição da área administrativa para dados</p>
+    <p class="frase">Transformo planilhas e registros soltos em respostas para quem precisa decidir.</p>
+    <p class="bio">Sou de Goiânia, trabalho com contratos e suprimentos e curso Gestão da Tecnologia da Informação. Busco vagas de analista júnior e projetos freelancer ou PJ.</p>
+    <p class="botoes"><a class="botao" href="#projetos">Meus projetos</a><a class="botao claro" href="#contato">Fale comigo</a></p>
+    <p class="redes"><a href="https://github.com/VitorArgolo-BI" aria-label="GitHub"><i class="ic" style="--i:url(imagens/icones/github.svg)"></i></a><a href="https://www.linkedin.com/in/vitorgargolo" aria-label="LinkedIn"><i class="ic" style="--i:url(imagens/icones/linkedin.svg)"></i></a></p>
   </div>
+  <div class="moldura"><img src="imagens/vitor.jpg" width="460" height="460" alt="Vitor Argôlo"></div>
+  <a class="explorar" href="#sobre">Explorar <i class="ic" style="--i:url(imagens/icones/seta.svg)"></i></a>
+</div></section>
 
-  <figure class="grafico">
-    <figcaption>
-      <h2>A Casa Cerrado vendeu 7% a mais em 2025 e lucrou 9% a menos</h2>
-      <p id="leitura" class="leitura" aria-live="polite"></p>
-    </figcaption>
-    <svg id="escala" role="img" aria-label="Receita líquida e margem bruta por mês, de janeiro de 2024 a dezembro de 2025. A margem fica perto de 24% em 2024 e perto de 20% em 2025."></svg>
-    <label class="mes" for="mes">Mês em destaque</label>
-    <input id="mes" type="range" min="0" max="23" value="12">
-    <p class="nota">Empresa e dados fictícios, criados para estudo.</p>
-    <details>
-      <summary>Ver os números em tabela</summary>
-      <table><thead><tr><th>Mês</th><th>Receita líquida</th><th>Margem bruta</th></tr></thead><tbody id="tabela"></tbody></table>
-    </details>
-  </figure>
-</section>
-
-<section class="band caso" id="caso">
-  <h2>Por que o lucro caiu se a venda cresceu</h2>
-  <p class="lide">Projeto 1, varejo. A Casa Cerrado tem três lojas de material de construção na região de Goiânia. A análise cobre 97.457 itens vendidos em dois anos.</p>
-  <dl class="achados">
-    <div><dt>9,3%</dt><dd><strong>A perda está nos materiais básicos.</strong> A margem de cimento, aço, areia e tijolo caiu de 15,7% para 9,3%. O custo subiu 7% e o preço, apenas 3%.</dd></div>
-    <div><dt>−38%</dt><dd><strong>A campanha de desconto não se pagou.</strong> De março a dezembro, os Básicos venderam 12% mais unidades que em 2024 e deram 38% menos lucro.</dd></div>
-    <div><dt>9,1%</dt><dd><strong>Trindade desconta muito mais.</strong> A loja concedeu 9,1% em 2025, contra 3,6% nas outras duas, e fechou com margem de 16,3%.</dd></div>
-    <div><dt>60</dt><dd><strong>Poucos produtos sustentam a receita.</strong> Dos 290 produtos vendidos em 2025, 60 respondem por 80% da receita (classe A da curva ABC).</dd></div>
-  </dl>
-  <div class="duas">
-    <div>
-      <h3>O que eu recomendaria</h3>
-      <ul>
-        <li>Encerrar a campanha dos Básicos ou restringi-la a produtos e prazo definidos.</li>
-        <li>Repassar aos Básicos o aumento de custo, acompanhando o efeito no volume vendido.</li>
-        <li>Exigir aprovação para desconto acima de 5%, começando por Trindade.</li>
-      </ul>
-    </div>
-    <div>
-      <h3>A consulta que revelou a queda</h3>
-<pre tabindex="0"><code>-- receita líquida e margem bruta por ano
-SELECT
-  strftime('%Y', data_venda) AS ano,
-  ROUND(SUM(quantidade * preco_unitario
-    * (1 - desconto_pct)), 2) AS receita_liquida,
-  ROUND(100.0 * (1 - SUM(quantidade * custo_unitario)
-    / SUM(quantidade * preco_unitario
-    * (1 - desconto_pct))), 1) AS margem_pct
-FROM vendas
-GROUP BY ano
-ORDER BY ano;</code></pre>
-    </div>
+<section id="sobre" class="folha"><div class="dentro">
+  <p class="num">02.</p>
+  <h2>Sobre mim</h2>
+  <div class="texto">
+    <p>Minha trajetória começou na rotina administrativa: contratos, certidões, notas fiscais e documentos de fornecedores. Foi ali que vi de perto o que acontece quando uma informação <strong>atrasa ou chega errada</strong>.</p>
+    <p>Hoje levo essa vivência para a análise de dados. Parto da pergunta do negócio, organizo a base, faço as contas e explico o resultado em <strong>linguagem simples</strong>.</p>
+    <p>Dois dos meus projetos nasceram dessa experiência: o de notas fiscais retidas e o de conformidade de contratos.</p>
   </div>
-</section>
+  <div class="numeros"><div><strong>6</strong><span>Projetos de análise publicados</span></div><div><strong>180h</strong><span>Cursos de dados na FIAP</span></div><div><strong>170 para 20</strong><span>Notas fiscais retidas, redução com a minha participação em um hospital</span></div></div>
+</div></section>
 
-<section class="band" id="projetos">
+<section id="atuacao" class=""><div class="dentro">
+  <p class="num">03.</p>
+  <h2>Atuação</h2>
+  <p class="intro">O que faço em um projeto de dados, da base bruta à recomendação.</p>
+  <div class="cinco"><article class="cartao centro"><i class="ic" style="--i:url(imagens/icones/powerquery.svg)"></i><h3>1. Limpeza e padronização</h3><p>Corrijo duplicidades, datas em formatos diferentes e valores gravados como texto antes de fazer qualquer conta.</p></article><article class="cartao centro"><i class="ic" style="--i:url(imagens/icones/sql.svg)"></i><h3>2. Consultas em SQL</h3><p>Cruzo tabelas e respondo a perguntas de negócio com JOIN, CTE e funções de janela.</p></article><article class="cartao centro"><i class="ic" style="--i:url(imagens/icones/graficos.svg)"></i><h3>3. Painéis em Power BI</h3><p>Monto o modelo de dados, as medidas em DAX e páginas que partem da pergunta principal.</p></article><article class="cartao centro"><i class="ic" style="--i:url(imagens/icones/estatistica.svg)"></i><h3>4. Análise e recomendação</h3><p>Separo causa provável de coincidência, estimo o efeito de cada ação e deixo claros os limites.</p></article><article class="cartao centro"><i class="ic" style="--i:url(imagens/icones/documento.svg)"></i><h3>5. Documentação</h3><p>Registro regras, fontes e decisões para que outra pessoa possa conferir e continuar o trabalho.</p></article></div>
+  <p class="sub">Competências</p>
+  <div class="tres"><article class="cartao lista"><h3>Vivência administrativa</h3><ul><li>Contratos, aditivos e certidões de fornecedores.</li><li>Conferência de notas fiscais e contas a pagar.</li><li>Uso de sistemas como TOTVS RM e MV.</li></ul></article><article class="cartao lista"><h3>Olhar analítico</h3><ul><li>Conferência dos números em mais de uma fonte.</li><li>Atenção a exceções e dados fora do padrão.</li><li>Pergunta de negócio antes da ferramenta.</li></ul></article><article class="cartao lista"><h3>Comunicação</h3><ul><li>Resultado explicado sem jargão.</li><li>Contato com fornecedores e outras áreas.</li><li>Facilidade para trabalhar em equipe.</li></ul></article></div>
+</div></section>
+
+<section id="ferramentas" class=""><div class="dentro">
+  <p class="num">04.</p>
+  <h2>Ferramentas e tecnologias</h2>
+  <p class="intro">Excel é a que uso com mais segurança. As demais aplico nos projetos e continuo estudando.</p>
+  <h3 class="grupo">Dados e linguagens</h3>
+  <ul class="ferr"><li><i class="ic" style="--i:url(imagens/icones/sql.svg)"></i>SQL</li><li><i class="ic" style="--i:url(imagens/icones/sqlite.svg)"></i>SQLite</li><li><i class="ic" style="--i:url(imagens/icones/python.svg)"></i>Python</li><li><i class="ic" style="--i:url(imagens/icones/pandas.svg)"></i>Pandas</li><li><i class="ic" style="--i:url(imagens/icones/jupyter.svg)"></i>Jupyter</li></ul>
+  <h3 class="grupo">BI e planilhas</h3>
+  <ul class="ferr"><li><i class="ic" style="--i:url(imagens/icones/powerbi.svg)"></i>Power BI</li><li><i class="ic" style="--i:url(imagens/icones/dax.svg)"></i>DAX</li><li><i class="ic" style="--i:url(imagens/icones/powerquery.svg)"></i>Power Query</li><li><i class="ic" style="--i:url(imagens/icones/microsoftexcel.svg)"></i>Excel</li></ul>
+  <h3 class="grupo">Apoio</h3>
+  <ul class="ferr"><li><i class="ic" style="--i:url(imagens/icones/estatistica.svg)"></i>Estatística</li><li><i class="ic" style="--i:url(imagens/icones/github.svg)"></i>GitHub</li><li><i class="ic" style="--i:url(imagens/icones/powerautomate.svg)"></i>Power Automate</li></ul>
+</div></section>
+
+<section id="formacao" class="folha"><div class="dentro">
+  <p class="num">05.</p>
+  <h2>Formação e cursos</h2>
+  <div class="quatro"><article class="cartao centro"><p class="selo">Graduação</p><small>Faculdade Unyleya</small><h3>Gestão da Tecnologia da Informação</h3><p>Curso superior de tecnologia, com conclusão prevista para junho de 2027.</p></article><article class="cartao centro"><p class="selo">80h</p><small>FIAP</small><h3>Python</h3><p>Programação aplicada ao tratamento e à análise de dados.</p></article><article class="cartao centro"><p class="selo">60h</p><small>FIAP</small><h3>Big Data e Analytics</h3><p>Conceitos de grandes volumes de dados e análise.</p></article><article class="cartao centro"><p class="selo">40h</p><small>FIAP</small><h3>Business Intelligence</h3><p>Fundamentos de BI e uso de indicadores na decisão.</p></article></div>
+</div></section>
+
+<section id="experiencia" class=""><div class="dentro">
+  <p class="num">06.</p>
+  <h2>Experiência profissional</h2>
+  <ol class="linha">
+    <li class="atual">
+      <div class="cab"><h3>Assistente Júnior <em>Cargo atual</em></h3><span>set/2026 a atual</span></div>
+      <p class="onde">Contratos e Suprimentos</p>
+      <p class="resumo">Formalização de contratos e controle da documentação de fornecedores.</p>
+      <div class="itens"><div><h4>Contratos e aditivos</h4><p>Formalizo contratos, aditivos e distratos com fornecedores.</p></div><div><h4>Análise documental</h4><p>Analiso documentos societários, fiscais e trabalhistas exigidos para a contratação.</p></div><div><h4>Controle de validade</h4><p>Confiro certidões e acompanho as pendências de cada fornecedor.</p></div></div>
+    </li>
+    <li>
+      <div class="cab"><h3>Assistente Administrativo Sênior</h3><span>jan/2026 a mar/2026</span></div>
+      <p class="onde">Hospital, Financeiro (Contas a Pagar)</p>
+      <p class="resumo">Conferência de dados e documentos para liberar pagamentos.</p>
+      <div class="itens"><div><h4>Notas fiscais retidas</h4><p>Contribuí para reduzir as pendências de cerca de 170 para 20 notas.</p></div><div><h4>Medições</h4><p>Apurei medições a partir dos registros das folhas de ponto.</p></div><div><h4>Qualidade do cadastro</h4><p>Corrigi dados de fornecedores nos sistemas TOTVS RM e MV.</p></div></div>
+    </li>
+    <li>
+      <div class="cab"><h3>Estagiário de Segurança da Informação</h3><span>jan/2024 a nov/2025</span></div>
+      <p class="onde">Indústria de alimentos</p>
+      <p class="resumo">Dois anos de contato com tecnologia, processos e conscientização.</p>
+      <div class="itens"><div><h4>Automação</h4><p>Criei automações de processos com Power Automate.</p></div><div><h4>Conscientização</h4><p>Atuei nas campanhas internas de segurança da informação.</p></div></div>
+    </li>
+  </ol>
+</div></section>
+
+<section id="projetos" class=""><div class="dentro">
+  <p class="num">07.</p>
   <h2>Projetos</h2>
-  <p class="lide">Seis problemas de negócio de setores diferentes, do mais simples ao mais avançado. As empresas e os dados são fictícios, e os efeitos das ações são estimativas.</p>
-  <ol id="lista" class="lista"></ol>
-</section>
+  <p class="intro">Seis problemas de negócio de setores diferentes. As empresas e os dados são fictícios, e os efeitos das ações são estimativas.</p>
+  <div id="lista"></div>
+</div></section>
 
-<section class="band sobre" id="sobre">
-  <h2>Da rotina administrativa para os dados</h2>
-  <div class="duas">
-    <div>
-      <p>Trabalho com formalização de contratos, aditivos, certidões e documentos de fornecedores, e já cuidei da conferência de notas fiscais. Conheço de perto o que acontece quando uma informação atrasa ou chega errada.</p>
-      <p>É dessa experiência que vêm os projetos de notas fiscais retidas e de conformidade de contratos. Curso Gestão da Tecnologia da Informação e estudo análise de dados à noite e nos fins de semana.</p>
-    </div>
-    <dl class="ferramentas">
-      <div><dt>Uso com segurança</dt><dd>Excel</dd></div>
-      <div><dt>Aplico nos projetos e continuo estudando</dt><dd>Power BI, SQL, Python, estatística</dd></div>
-    </dl>
-  </div>
-</section>
+<section id="proximos" class=""><div class="dentro">
+  <p class="num">08.</p>
+  <h2>Próximos passos</h2>
+  <div class="duas"><article class="cartao"><p class="selo">Em andamento</p><h3>Painéis no Power BI</h3><p>Revisão final dos painéis dos seis projetos no Power BI Desktop, com os dados carregados.</p></article><article class="cartao"><p class="selo">Contínuo</p><h3>SQL, Python e DAX</h3><p>Estudo à noite e nos fins de semana, com foco em funções de janela, Pandas e medidas de tempo.</p></article></div>
+</div></section>
+
+<section id="contato" class="rodape"><div class="dentro">
+  <p class="num">09.</p>
+  <h2>Contato</h2>
+  <p class="intro">Vamos conversar? Estou aberto a vagas de analista de dados júnior e a projetos freelancer ou PJ.</p>
+  <div class="tres" id="contatos"></div>
+  <p class="fim"><a href="#inicio">Voltar ao topo</a></p>
+  <p class="fim">Projetos de estudo com empresas e dados fictícios, desenvolvidos com apoio de inteligência artificial.</p>
+  <p class="fim">© 2026 Vitor Argôlo</p>
+</div></section>
 </main>
-
-<footer class="band rodape" id="contato">
-  <h2>Vamos conversar</h2>
-  <ul id="contatos"></ul>
-  <p>Projetos de estudo com empresas e dados fictícios, desenvolvidos com apoio de inteligência artificial.</p>
-</footer>
 <script src="projetos.js"></script>
 <script src="site.js"></script>
 </body>

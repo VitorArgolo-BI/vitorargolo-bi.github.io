@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Casa Cerrado: vendas em alta, lucro em queda</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Estudo de caso de varejo: por que o lucro bruto caiu 9% em um ano em que a venda cresceu 7%.">
+<meta name="theme-color" content="#10213f">
+<meta property="og:title" content="Casa Cerrado: vendas em alta, lucro em queda">
+<meta property="og:description" content="Estudo de caso de varejo: por que o lucro bruto caiu 9% em um ano em que a venda cresceu 7%.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://vitorargolo-bi.github.io/imagens/vitor.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='4' fill='%2310213f'/><path d='M3 8h2v5H3zM7 5h2v8H7zM11 3h2v10h-2z' fill='%239cc9ff'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo"><div class="dentro">
+  <a class="avatar" href="index.html" aria-label="Início"><img src="imagens/vitor.jpg" alt=""></a>
+  <nav class="curta"><a href="index.html#projetos">Voltar aos projetos</a></nav>
+</div></header>
+<main class="caso"><div class="dentro">
+  <h1>Por que o lucro caiu se a venda cresceu</h1>
+  
+  <p class="intro">A Casa Cerrado tem três lojas de material de construção na região de Goiânia. A análise cobre 97.457 itens vendidos em dois anos.</p>
+  <figure class="grafico">
+    <figcaption>
+      <h2>A Casa Cerrado vendeu 7% a mais em 2025 e lucrou 9% a menos</h2>
+      <p id="leitura" class="leitura" aria-live="polite"></p>
+    </figcaption>
+    <svg id="escala" role="img" aria-label="Receita líquida e margem bruta por mês, de janeiro de 2024 a dezembro de 2025. A margem fica perto de 24% em 2024 e perto de 20% em 2025."></svg>
+    <label class="mes" for="mes">Mês em destaque</label>
+    <input id="mes" type="range" min="0" max="23" value="12">
+    <p class="nota">Empresa e dados fictícios, criados para estudo.</p>
+    <details>
+      <summary>Ver os números em tabela</summary>
+      <table><thead><tr><th>Mês</th><th>Receita líquida</th><th>Margem bruta</th></tr></thead><tbody id="tabela"></tbody></table>
+    </details>
+  </figure>
+  <dl class="achados">
+    <div><dt>9,3%</dt><dd><strong>A perda está nos materiais básicos.</strong> A margem de cimento, aço, areia e tijolo caiu de 15,7% para 9,3%. O custo subiu 7% e o preço, apenas 3%.</dd></div>
+    <div><dt>−38%</dt><dd><strong>A campanha de desconto não se pagou.</strong> De março a dezembro, os Básicos venderam 12% mais unidades que em 2024 e deram 38% menos lucro.</dd></div>
+    <div><dt>9,1%</dt><dd><strong>Trindade desconta muito mais.</strong> A loja concedeu 9,1% em 2025, contra 3,6% nas outras duas, e fechou com margem de 16,3%.</dd></div>
+    <div><dt>60</dt><dd><strong>Poucos produtos sustentam a receita.</strong> Dos 290 produtos vendidos em 2025, 60 respondem por 80% da receita (classe A da curva ABC).</dd></div>
+  </dl>
+  <div class="duas solto">
+    <div>
+      <h3>O que eu recomendaria</h3>
+      <ul>
+        <li>Encerrar a campanha dos Básicos ou restringi-la a produtos e prazo definidos.</li>
+        <li>Repassar aos Básicos o aumento de custo, acompanhando o efeito no volume vendido.</li>
+        <li>Exigir aprovação para desconto acima de 5%, começando por Trindade.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>A consulta que revelou a queda</h3>
+<pre tabindex="0"><code>-- receita líquida e margem bruta por ano
+SELECT
+  strftime('%Y', data_venda) AS ano,
+  ROUND(SUM(quantidade * preco_unitario
+    * (1 - desconto_pct)), 2) AS receita_liquida,
+  ROUND(100.0 * (1 - SUM(quantidade * custo_unitario)
+    / SUM(quantidade * preco_unitario
+    * (1 - desconto_pct))), 1) AS margem_pct
+FROM vendas
+GROUP BY ano
+ORDER BY ano;</code></pre>
+    </div>
+  </div>
+
+  
+</div></main>
+<script src="projetos.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

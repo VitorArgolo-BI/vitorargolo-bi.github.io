@@ -4,18 +4,20 @@ Site de portfólio em análise de dados e BI, publicado com GitHub Pages em http
 
 ## Como atualizar
 
-Edite apenas o arquivo `projetos.js`:
+Quase tudo muda no arquivo `projetos.js`:
 
 - **Projeto concluído:** troque `estado` para `'pronto'` e cole os endereços em `links`.
 - **Contato:** preencha `linkedin` e `email` em `CONTATO`. Campos vazios não aparecem no site.
+- **Foto:** substitua `imagens/vitor.jpg`.
 
 ## Arquivos
 
 | Arquivo | Conteúdo |
 |---|---|
-| `index.html` | Textos e estrutura da página |
+| `index.html` | Textos e estrutura da página principal |
+| `caso.html` | Estudo de caso do Projeto 1, com gráfico interativo |
 | `projetos.js` | Projetos, contatos e números do gráfico |
-| `imagens/` | Um gráfico por projeto |
+| `imagens/` | Foto, um gráfico por projeto e ícones ([Simple Icons](https://simpleicons.org), CC0, e desenhos próprios) |
 | `site.js` | Montagem da lista e do gráfico |
 | `estilo.css` | Aparência |
 
