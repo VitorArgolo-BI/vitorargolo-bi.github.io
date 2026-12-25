@@ -46,14 +46,13 @@ h1{font-size:clamp(42px,6.4vw,68px);font-weight:500;line-height:1.05;letter-spac
 .redes a:hover{background:#ffffff40}
 .moldura{padding:14px;border:2px solid var(--claro);border-radius:18px;background:#ffffff14;box-shadow:0 18px 40px #0006}
 .moldura img{display:block;width:100%;height:auto;aspect-ratio:4/4.7;object-fit:cover;object-position:62% 50%;border-radius:8px}
-/* a seta percorre a borda do botão; quem pede menos movimento vê a seta parada */
-.explorar{grid-column:1/-1;justify-self:center;position:relative;display:grid;place-items:center;width:104px;height:104px;margin:8px;border-radius:22px;font-size:15px;font-weight:500;color:#fff;text-decoration:none;box-shadow:inset 0 0 0 1px #ffffff33;transition:background-color .2s,color .2s}
-.explorar:hover,.explorar:focus-visible{background:#9cc9ff40}
-.explorar svg{position:absolute;inset:-8px;width:120px;height:120px;fill:none;stroke:var(--claro);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.rastro{stroke-dasharray:28 72;stroke-dashoffset:28;animation:rastro 4s linear infinite}
-.ponta{offset-path:path("M52 .5H81.5a22 22 0 0 1 22 22V81.5a22 22 0 0 1-22 22H22.5a22 22 0 0 1-22-22V22.5a22 22 0 0 1 22-22z");offset-rotate:auto;animation:ponta 4s linear infinite}
-@keyframes rastro{to{stroke-dashoffset:-72}}
-@keyframes ponta{to{offset-distance:100%}}
+/* três linhas percorrem a borda enquanto o mouse está em cima */
+.explorar{grid-column:1/-1;justify-self:center;position:relative;display:grid;place-items:center;width:124px;height:44px;margin:8px;border-radius:14px;font-size:14px;font-weight:500;color:#fff;text-decoration:none;box-shadow:inset 0 0 0 1px #ffffff33;transition:background-color .2s}
+.explorar:hover,.explorar:focus-visible{background:#9cc9ff26}
+.explorar svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--claro);stroke-width:2;stroke-linecap:round}
+.explorar rect{stroke-dasharray:16 17;animation:linhas 10s linear infinite paused}
+.explorar:hover rect,.explorar:focus-visible rect{animation-play-state:running}
+@keyframes linhas{to{stroke-dashoffset:-99}}
 /* seções */
 section:not(.abertura){padding:clamp(52px,7vw,84px) 0}
 .folha{background:var(--folha);border-block:1px solid var(--linha)}
@@ -160,4 +159,4 @@ pre{margin:12px 0 0;padding:18px;overflow-x:auto;border-radius:12px;background:v
 .cinco>*,.cinco>:nth-child(-n+2){grid-column:auto}
 .moldura{max-width:320px;justify-self:center}
 .projeto>img{padding:4px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rastro,.ponta{animation:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.explorar rect{animation:none}}
