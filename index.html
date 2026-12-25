@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Vitor Argôlo, dados e BI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfólio de análise de dados e BI de Vitor Argôlo, de Goiânia: projetos com SQL, Power BI, Excel e Python sobre problemas de negócio.">
+<meta property="og:title" content="Vitor Argôlo, análise de dados e BI">
+<meta property="og:description" content="Projetos com SQL, Power BI, Excel e Python sobre problemas de negócio.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M1 9h4v6H1zM6 5h4v10H6z' fill='%23777'/><path d='M11 1h4v14h-4z' fill='%23e4002b'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="band topo">
+  <a class="nome" href="#inicio">Vitor Argôlo</a>
+  <nav aria-label="Seções">
+    <a href="#caso">Caso</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="inicio">
+<section class="band abertura">
+  <div class="intro">
+    <h1>Análise de dados e BI para quem precisa decidir</h1>
+    <div>
+      <p>Sou de Goiânia e trabalho com contratos e suprimentos. Estou levando essa vivência para a área de dados, com SQL, Power BI, Excel e Python.</p>
+      <p>Disponível para vagas de analista júnior e projetos freelancer ou PJ.</p>
+    </div>
+  </div>
+
+  <figure class="grafico">
+    <figcaption>
+      <h2>A Casa Cerrado vendeu 7% a mais em 2025 e lucrou 9% a menos</h2>
+      <p id="leitura" class="leitura" aria-live="polite"></p>
+    </figcaption>
+    <svg id="escala" role="img" aria-label="Receita líquida e margem bruta por mês, de janeiro de 2024 a dezembro de 2025. A margem fica perto de 24% em 2024 e perto de 20% em 2025."></svg>
+    <label class="mes" for="mes">Mês em destaque</label>
+    <input id="mes" type="range" min="0" max="23" value="12">
+    <p class="nota">Empresa e dados fictícios, criados para estudo.</p>
+    <details>
+      <summary>Ver os números em tabela</summary>
+      <table><thead><tr><th>Mês</th><th>Receita líquida</th><th>Margem bruta</th></tr></thead><tbody id="tabela"></tbody></table>
+    </details>
+  </figure>
+</section>
+
+<section class="band caso" id="caso">
+  <h2>Por que o lucro caiu se a venda cresceu</h2>
+  <p class="lide">Projeto 1, varejo. A Casa Cerrado tem três lojas de material de construção na região de Goiânia. A análise cobre 97.457 itens vendidos em dois anos.</p>
+  <dl class="achados">
+    <div><dt>9,3%</dt><dd><strong>A perda está nos materiais básicos.</strong> A margem de cimento, aço, areia e tijolo caiu de 15,7% para 9,3%. O custo subiu 7% e o preço, apenas 3%.</dd></div>
+    <div><dt>−38%</dt><dd><strong>A campanha de desconto não se pagou.</strong> De março a dezembro, os Básicos venderam 12% mais unidades que em 2024 e deram 38% menos lucro.</dd></div>
+    <div><dt>9,1%</dt><dd><strong>Trindade desconta muito mais.</strong> A loja concedeu 9,1% em 2025, contra 3,6% nas outras duas, e fechou com margem de 16,3%.</dd></div>
+    <div><dt>60</dt><dd><strong>Poucos produtos sustentam a receita.</strong> Dos 290 produtos vendidos em 2025, 60 respondem por 80% da receita (classe A da curva ABC).</dd></div>
+  </dl>
+  <div class="duas">
+    <div>
+      <h3>O que eu recomendaria</h3>
+      <ul>
+        <li>Encerrar a campanha dos Básicos ou restringi-la a produtos e prazo definidos.</li>
+        <li>Repassar aos Básicos o aumento de custo, acompanhando o efeito no volume vendido.</li>
+        <li>Exigir aprovação para desconto acima de 5%, começando por Trindade.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>A consulta que revelou a queda</h3>
+<pre tabindex="0"><code>-- receita líquida e margem bruta por ano
+SELECT
+  strftime('%Y', data_venda) AS ano,
+  ROUND(SUM(quantidade * preco_unitario
+    * (1 - desconto_pct)), 2) AS receita_liquida,
+  ROUND(100.0 * (1 - SUM(quantidade * custo_unitario)
+    / SUM(quantidade * preco_unitario
+    * (1 - desconto_pct))), 1) AS margem_pct
+FROM vendas
+GROUP BY ano
+ORDER BY ano;</code></pre>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="projetos">
+  <h2>Projetos</h2>
+  <p class="lide">Seis problemas de negócio de setores diferentes, do mais simples ao mais avançado. As empresas e os dados são fictícios, e os efeitos das ações são estimativas.</p>
+  <ol id="lista" class="lista"></ol>
+</section>
+
+<section class="band sobre" id="sobre">
+  <h2>Da rotina administrativa para os dados</h2>
+  <div class="duas">
+    <div>
+      <p>Trabalho com formalização de contratos, aditivos, certidões e documentos de fornecedores, e já cuidei da conferência de notas fiscais. Conheço de perto o que acontece quando uma informação atrasa ou chega errada.</p>
+      <p>É dessa experiência que vêm os projetos de notas fiscais retidas e de conformidade de contratos. Curso Gestão da Tecnologia da Informação e estudo análise de dados à noite e nos fins de semana.</p>
+    </div>
+    <dl class="ferramentas">
+      <div><dt>Uso com segurança</dt><dd>Excel</dd></div>
+      <div><dt>Aplico nos projetos e continuo estudando</dt><dd>Power BI, SQL, Python, estatística</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer class="band rodape" id="contato">
+  <h2>Vamos conversar</h2>
+  <ul id="contatos"></ul>
+  <p>Projetos de estudo com empresas e dados fictícios, desenvolvidos com apoio de inteligência artificial.</p>
+</footer>
+<script src="projetos.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

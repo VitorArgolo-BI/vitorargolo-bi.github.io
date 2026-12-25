@@ -1,0 +1,58 @@
+// Edite só este arquivo para atualizar o site.
+// estado: 'pronto' (painel conferido e repositório no ar) ou 'andamento' (painel em revisão).
+// links: preencha o endereço quando existir; os vazios não aparecem no site.
+
+const CONTATO = {
+  github: 'https://github.com/VitorArgolo-BI',
+  linkedin: 'https://www.linkedin.com/in/vitorgargolo',
+  email: 'vitorgargolo@gmail.com'
+};
+
+const PROJETOS = [
+  { titulo: 'Curva ABC e desempenho de vendas', setor: 'Varejo', empresa: 'Casa Cerrado',
+    problema: 'O faturamento cresce, mas o lucro não. Quais produtos, lojas e descontos explicam isso?',
+    achado: 'A receita subiu 7,2% e o lucro bruto caiu 9,4%. A perda está nos materiais básicos, onde o custo subiu mais que o preço e a campanha de desconto não se pagou.',
+    imagem: 'imagens/1-varejo.png', alt: 'Variação do lucro bruto por categoria: os Básicos perderam R$ 409 mil e as outras seis categorias ganharam pouco.',
+    ferramentas: 'Power Query, SQL, Excel, Power BI', estado: 'andamento',
+    links: { 'Ver análise completa': '#caso', 'Repositório': 'https://github.com/VitorArgolo-BI/curva-abc-vendas-varejo', 'Painel': '' } },
+  { titulo: 'Turnover e absenteísmo', setor: 'Recursos humanos', empresa: 'Meia Ponte Serviços Terceirizados',
+    problema: 'A rotatividade alta encarece os contratos. Em quais postos, cargos e gestores ela se concentra?',
+    achado: 'O turnover subiu de 39,9% para 44,6% por causa dos contratos novos. Cinco dos 24 postos concentram 57% das saídas, e uma única equipe teve 77 desligamentos, quando o esperado para os cargos dela era 45.',
+    imagem: 'imagens/2-rh.png', alt: 'Desligamentos por posto em 2025: cinco postos somam 57% das saídas, com 25% do efetivo.',
+    ferramentas: 'Python (Pandas), SQL, Power BI', estado: 'andamento',
+    links: { 'Repositório': '', 'Painel': '' } },
+  { titulo: 'Notas fiscais retidas e tempo de liberação', setor: 'Gestão hospitalar', empresa: 'Hospital Santa Aurora',
+    problema: 'Notas paradas atrasam pagamentos e geram multas. Em que etapa o fluxo trava?',
+    achado: 'A trava é o ateste, com quase metade do tempo de liberação. O Financeiro fica com menos de 10%. Limitar o ateste a 7 dias reduziria os pagamentos em atraso de 730 para 411 notas, segundo a simulação.',
+    imagem: 'imagens/3-hospital.png', alt: 'Parte do tempo de liberação por etapa: ateste 46,5%, conferência 24,4%, fiscal 14,6%, financeiro 9,5% e recebimento 5,0%.',
+    ferramentas: 'SQL, Power Query, Excel, Power BI', estado: 'andamento',
+    links: { 'Repositório': '', 'Painel': '' } },
+  { titulo: 'Conformidade de fornecedores e contratos', setor: 'Suprimentos', empresa: 'Construtora Horizonte Planalto',
+    problema: 'Há certidões vencidas e aditivos sem controle. Quais contratos trazem mais risco?',
+    achado: 'Dos 135 contratos ativos, 43 têm alguma pendência. Nas obras do DF, desde abril de 2026, 19,8% dos pagamentos sem conferência foram para fornecedor irregular, contra 1,2% dos conferidos.',
+    imagem: 'imagens/4-contratos.png', alt: 'Contratos ativos por pendência: 17 com certidão vencida ou ausente, 13 com prazo vencido, 11 com aditivos acima de 25% e 7 com cadastro irregular.',
+    ferramentas: 'SQL, Python, Excel, Power BI', estado: 'andamento',
+    links: { 'Repositório': '', 'Painel': '' } },
+  { titulo: 'Inadimplência e fluxo de caixa', setor: 'Financeiro', empresa: 'Distribuidora Araguaia Alimentos',
+    problema: 'A empresa vende bem, mas falta caixa. Para onde foi o dinheiro?',
+    achado: 'As vendas cresceram 14,3%, e o caixa caiu de R$ 1,14 milhão para R$ 14 mil. O dinheiro ficou com os clientes: o prazo médio de recebimento passou de 27,6 para 44,5 dias.',
+    imagem: 'imagens/5-financeiro.png', alt: 'Do caixa de 2024 ao de 2025, em R$ mil: 1.143, mais 861 de resultado, menos 1.718 retidos com clientes, menos 271 pagos antes a fornecedores, igual a 14.',
+    ferramentas: 'SQL, Python, Power BI (DAX)', estado: 'andamento',
+    links: { 'Repositório': '', 'Painel': '' } },
+  { titulo: 'SLA, atrasos e custo de frete', setor: 'Logística do agro', empresa: 'AgroRota Transportes',
+    problema: 'Atrasos na safra custam caro. Quais rotas e períodos estouram o prazo e o custo?',
+    achado: 'Os atrasos custaram R$ 868 mil em 2025. Três rotas de porto fazem 19% das viagens e 59% desse custo, e o tempo se perde na fila de descarga, não na estrada.',
+    imagem: 'imagens/6-logistica.png', alt: 'Entregas no prazo por mês em 2025: na safra, os portos caem para perto de 50%, e os demais destinos ficam acima de 70%.',
+    ferramentas: 'SQL, Python (regressão), Power BI', estado: 'andamento',
+    links: { 'Repositório': '', 'Painel': '' } }
+];
+
+// Casa Cerrado, jan/2024 a dez/2025: [receita líquida em R$, margem bruta em %]
+const MESES = [
+  [905384, 23.5], [837391, 23.8], [987014, 24.0], [1072498, 23.9],
+  [1265534, 24.0], [1188623, 23.7], [1351160, 23.7], [1327178, 23.8],
+  [1159261, 23.9], [1153832, 23.7], [988088, 23.8], [816177, 24.1],
+  [906620, 22.1], [882330, 22.1], [1092218, 20.0], [1175891, 19.4],
+  [1342173, 19.9], [1271521, 19.6], [1493698, 20.1], [1367121, 19.8],
+  [1305703, 20.4], [1261993, 19.4], [990590, 20.2], [896566, 20.1]
+];
