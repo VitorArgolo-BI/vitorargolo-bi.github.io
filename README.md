@@ -18,7 +18,7 @@ Quase tudo muda no arquivo `projetos.js`:
 | `caso.html` | Estudo de caso do Projeto 1, com gráfico interativo |
 | `projetos.js` | Projetos, contatos e números do gráfico |
 | `imagens/` | Foto, um gráfico por projeto e ícones ([Simple Icons](https://simpleicons.org), CC0, e desenhos próprios) |
-| `site.js` | Montagem da lista e do gráfico |
+| `site.js` | Montagem das listas, gráfico, menu e modo escuro |
 | `estilo.css` | Aparência |
 
 As empresas e os dados dos projetos são fictícios.

@@ -5,6 +5,22 @@
   const ICONES = { 'SQL': 'sql', 'Python': 'python', 'Python (Pandas)': 'pandas', 'Python (regressão)': 'python',
     'Excel': 'microsoftexcel', 'Power BI': 'powerbi', 'Power BI (DAX)': 'powerbi', 'Power Query': 'powerquery' };
 
+  // Modo escuro: a escolha fica guardada no navegador do visitante.
+  const pintarBotao = () => {
+    const escuro = document.documentElement.dataset.tema === 'escuro';
+    const texto = escuro ? 'Ativar modo claro' : 'Ativar modo escuro';
+    $('tema').innerHTML = icone(escuro ? 'sol' : 'lua');
+    $('tema').title = texto;
+    $('tema').setAttribute('aria-label', texto);
+  };
+  $('tema').addEventListener('click', () => {
+    const tema = document.documentElement.dataset.tema === 'escuro' ? 'claro' : 'escuro';
+    document.documentElement.dataset.tema = tema;
+    try { localStorage.setItem('tema', tema); } catch (e) {}
+    pintarBotao();
+  });
+  pintarBotao();
+
   if ($('abrir')) {
     const alternar = aberto => { $('menu').classList.toggle('aberto', aberto); $('abrir').setAttribute('aria-expanded', aberto); };
     $('abrir').addEventListener('click', () => alternar(!$('menu').classList.contains('aberto')));

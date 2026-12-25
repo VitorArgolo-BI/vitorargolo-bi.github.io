@@ -13,14 +13,16 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='4' fill='%2310213f'/><path d='M3 8h2v5H3zM7 5h2v8H7zM11 3h2v10h-2z' fill='%239cc9ff'/></svg>">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<script>try { if (localStorage.getItem('tema') === 'escuro') document.documentElement.dataset.tema = 'escuro'; } catch (e) {}</script>
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 <a class="pular" href="#sobre">Ir para o conteúdo</a>
 <header class="topo"><div class="dentro">
   <a class="avatar" href="#inicio" aria-label="Início"><img src="imagens/vitor.jpg" alt=""></a>
-  <button id="abrir" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i class="ic" style="--i:url(imagens/icones/menu.svg)"></i></button>
   <nav id="menu" aria-label="Seções"><a href="#inicio"><span>01.</span> Início</a><a href="#sobre"><span>02.</span> Sobre</a><a href="#atuacao"><span>03.</span> Atuação</a><a href="#ferramentas"><span>04.</span> Ferramentas</a><a href="#formacao"><span>05.</span> Formação</a><a href="#experiencia"><span>06.</span> Experiência</a><a href="#projetos"><span>07.</span> Projetos</a><a href="#proximos"><span>08.</span> Próximos passos</a><a href="#contato"><span>09.</span> Contato</a></nav>
+  <button id="tema" aria-label="Ativar modo escuro" title="Ativar modo escuro"><i class="ic" style="--i:url(imagens/icones/lua.svg)"></i></button>
+  <button id="abrir" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i class="ic" style="--i:url(imagens/icones/menu.svg)"></i></button>
 </div></header>
 <main>
 <section id="inicio" class="abertura"><div class="dentro">
@@ -90,7 +92,7 @@
       <div class="cab"><h3>Assistente Administrativo Sênior</h3><span>jan/2026 a mar/2026</span></div>
       <p class="onde">HMTJ, Financeiro (Contas a Pagar)</p>
       <p class="resumo">Conferência de dados e documentos para liberar pagamentos.</p>
-      <div class="itens"><div><h4>Conferência de notas fiscais</h4><p>Conferi dados e documentos e acompanhei as pendências até a liberação.</p></div><div><h4>Medições</h4><p>Apurei medições a partir dos registros das folhas de ponto.</p></div><div><h4>Qualidade do cadastro</h4><p>Corrigi dados de fornecedores nos sistemas TOTVS RM e MV.</p></div></div>
+      <div class="itens"><div><h4>Conferência de notas fiscais</h4><p>Conferi dados e documentos e acompanhei as pendências.</p></div><div><h4>Medições</h4><p>Apurei medições a partir dos registros das folhas de ponto.</p></div><div><h4>Qualidade do cadastro</h4><p>Corrigi dados de fornecedores nos sistemas TOTVS RM e MV.</p></div></div>
     </li>
     <li>
       <div class="cab"><h3>Estagiário de Segurança da Informação</h3><span>jan/2024 a nov/2025</span></div>
