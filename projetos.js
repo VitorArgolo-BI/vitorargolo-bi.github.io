@@ -46,7 +46,7 @@ const PROJETOS = [
     abordagem: 'Montei a ponte entre resultado e caixa, calculei os prazos médios e previ os recebimentos pelo histórico de cada grupo de clientes.',
     achado: 'As vendas cresceram 14,3%, e o caixa caiu de R$ 1,14 milhão para R$ 14 mil. O dinheiro ficou com os clientes: o prazo médio de recebimento passou de 27,6 para 44,5 dias.',
     recomendacao: 'Cobrar os cinco maiores devedores, renegociar prazos e bloquear venda a prazo para quem deve há mais de 30 dias.',
-    imagem: 'imagens/5-financeiro.png', alt: 'Do caixa de 2024 ao de 2025, em R$ mil: 1.143, mais 861 de resultado, menos 1.718 retidos com clientes, menos 271 pagos antes a fornecedores, igual a 14.',
+    imagem: 'imagens/5-financeiro-painel.png', alt: 'Prévia do painel de caixa de 2025: vendas de R$ 30,4 milhões, alta de 14,3%, e caixa de R$ 14 mil, contra R$ 1,14 milhão em 2024. A inadimplência passou de 2,3% para 10,7%.',
     ferramentas: 'SQL, Python, Power BI (DAX)', estado: 'andamento',
     links: { 'Repositório': 'https://github.com/VitorArgolo-BI/araguaia-caixa', 'Painel': '' } },
   { titulo: 'SLA, atrasos e custo de frete', setor: 'Logística do agro', empresa: 'AgroRota Transportes',
