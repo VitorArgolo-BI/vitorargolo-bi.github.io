@@ -79,8 +79,11 @@ section:not(.abertura){padding:clamp(52px,7vw,84px) 0}
 .lista li::before{content:">";position:absolute;left:0;font-weight:600;color:var(--sinal)}
 .grupo{margin-top:36px;padding-bottom:8px;border-bottom:1px solid var(--linha);font-size:15px}
 .ferr{display:flex;flex-wrap:wrap;justify-content:center;gap:22px 28px;margin-top:22px}
-.ferr li{display:grid;justify-items:center;gap:10px;width:96px;font-size:14px;text-align:center;color:var(--cinza)}
-.ferr .ic{width:34px;height:34px;color:var(--titulo)}
+.ferr li{display:grid;align-content:start;justify-items:center;gap:10px;width:96px;font-size:14px;text-align:center;color:var(--cinza)}
+.cubo{display:grid;place-items:center;width:80px;height:80px;border:1px solid var(--linha);border-radius:20px;background:var(--cartao);color:var(--titulo);box-shadow:0 1px 3px #10213f12;transition:transform .3s,background-color .3s,border-color .3s,color .3s,box-shadow .3s}
+.cubo .ic{width:36px;height:36px;transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.ferr li:hover .cubo{transform:translateY(-6px);border-color:var(--claro);background:var(--claro);color:#10213f;box-shadow:0 10px 22px #1f6fd640}
+.ferr li:hover .ic{transform:rotate(-8deg) scale(1.2)}
 .cartao .selo,.selo{display:inline-block;margin:0;padding:4px 14px;border-radius:14px;background:var(--selo);color:var(--titulo);font-size:13px;font-weight:600}
 .duas .selo+h3{margin-top:12px}
 /* experiência */
@@ -158,4 +161,4 @@ pre{margin:12px 0 0;padding:18px;overflow-x:auto;border-radius:12px;background:v
 .cinco>*,.cinco>:nth-child(-n+2){grid-column:auto}
 .moldura{max-width:320px;justify-self:center}
 .projeto>img{padding:4px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.explorar rect{animation:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.explorar rect{animation:none}.cubo,.cubo .ic{transition:none}.ferr li:hover .cubo,.ferr li:hover .ic{transform:none}}
